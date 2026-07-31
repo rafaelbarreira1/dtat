@@ -3,13 +3,13 @@ import os
 from groq import Groq
 
 # Configurar chave da API
-os.environ["GROQ_API_KEY"] = ""
+os.environ["GROQ_API_KEY"] = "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"
 
 client = Groq(api_key=os.environ.get("GROQ_API_KEY"))
 
 def chat_groq(prompt):
     completion = client.chat.completions.create(
-        model="meta-llama/llama-4-scout-17b-16e-instruct",
+        model="openai/gpt-oss-120b",
         messages=[{"role": "user", "content": prompt}],
         temperature=0.7,
         max_tokens=1024
